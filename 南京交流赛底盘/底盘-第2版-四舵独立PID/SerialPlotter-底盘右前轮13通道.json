@@ -1,0 +1,86 @@
+{
+  "connType": "serial",
+  "serialBaud": "115200",
+  "serialData": "8",
+  "serialStop": "1",
+  "serialParity": "none",
+  "enableHeader": true,
+  "headerHex": "A5 5A A5 5A",
+  "enableFooter": true,
+  "footerHex": "0D 0A 55 AA",
+  "enableChecksum": false,
+  "dataType": "float32",
+  "endianness": "little",
+  "channelsCount": "13",
+  "maxPoints": "30000",
+  "plotWindowPoints": "1000",
+  "plotViewMode": "time",
+  "plotYScaleMode": "auto",
+  "channels": [
+    {
+      "name": "采样序号",
+      "color": "#64748b",
+      "visible": false
+    },
+    {
+      "name": "底盘模式",
+      "color": "#a855f7",
+      "visible": false
+    },
+    {
+      "name": "前后速度 VxSet",
+      "color": "#2563eb",
+      "visible": false
+    },
+    {
+      "name": "左右速度 Vyset",
+      "color": "#0891b2",
+      "visible": false
+    },
+    {
+      "name": "旋转速度 Wzset",
+      "color": "#7c3aed",
+      "visible": false
+    },
+    {
+      "name": "原始目标角 度",
+      "color": "#ef4444",
+      "visible": true
+    },
+    {
+      "name": "实际编码器 计数",
+      "color": "#3b82f6",
+      "visible": true
+    },
+    {
+      "name": "优化后目标角 计数",
+      "color": "#f59e0b",
+      "visible": false
+    },
+    {
+      "name": "驱动方向 dirt",
+      "color": "#22c55e",
+      "visible": true
+    },
+    {
+      "name": "驱动目标转速 rpm",
+      "color": "#ec4899",
+      "visible": false
+    },
+    {
+      "name": "导航原始 vx",
+      "color": "#0d9488",
+      "visible": false
+    },
+    {
+      "name": "导航原始 vy",
+      "color": "#65a30d",
+      "visible": false
+    },
+    {
+      "name": "导航原始 wz",
+      "color": "#ea580c",
+      "visible": false
+    }
+  ]
+}

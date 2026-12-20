@@ -1,0 +1,39 @@
+# Keil MDK / ARMCC build outputs
+**/OBJ/
+**/Listings/
+**/Objects/
+*.o
+*.obj
+*.crf
+*.d
+*.axf
+*.map
+*.lst
+*.dep
+*.lnp
+*.hex
+*.bin
+*.iex
+*.htm
+*.build_log.htm
+*.uvguix.*
+JLinkLog.txt
+
+# Alternative USB build output folders
+**/usb-legacy-build/
+**/usb-vision-build/
+
+# Python
+__pycache__/
+*.pyc
+
+# Test executables / local tools
+*.exe
+*.lock
+
+# IDE local settings
+**/.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
